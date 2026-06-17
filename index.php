@@ -1,1 +1,1 @@
-<? echo "Hello Doctor Void";
+<?php echo "Hello Doctor Void";
